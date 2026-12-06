@@ -15,8 +15,8 @@ devDependencies:
     specifier: 7.2.0
     version: 7.2.0(@babel/core@7.29.7)(rollup@4.69.1)
   '@rollup/plugin-terser':
-    specifier: 1.0.2
-    version: 1.0.2(rollup@4.69.1)
+    specifier: 1.1.0
+    version: 1.1.0(rollup@4.69.1)
   concurrently:
     specifier: 10.0.7
     version: 10.0.7
@@ -769,11 +769,11 @@ packages:
       - supports-color
     dev: true
 
-  /@rollup/plugin-terser@1.0.2(rollup@4.69.1):
-    resolution: {integrity: sha512-+UihHnuLnQDQ/9wog7ym+7oawCXkjTIo0WwkK7s//0mkktTN0VhYk6fGVxH+NtGzW064w5RCGgreMDxRVhHCzw==}
+  /@rollup/plugin-terser@1.1.0(rollup@4.69.1):
+    resolution: {integrity: sha512-b6C6M5XyeKyMe+gmoquyRmrKEmaBfgHO1A/Z5NHDV060ECJEfmi4XV/7UuPm2UcT9IHmB65l0Hmi7ZZYSPRAtA==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
-      rollup: ^2.0.0||^3.0.0||^4.0.0
+      rollup: ^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
